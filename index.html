@@ -55,7 +55,7 @@
 <style>
 .battle-arena{isolation:isolate}
 .battle-arena.has-fx canvas{filter:saturate(1.22) brightness(1.08)}
-.combat-fx{position:absolute;inset:0;z-index:5;overflow:hidden;pointer-events:none;display:grid;place-items:center;isolation:isolate}
+.combat-fx{position:fixed;inset:0;z-index:9999;overflow:hidden;pointer-events:none;display:grid;place-items:center;isolation:isolate}
 .fx-wash{position:absolute;inset:-25%;background:radial-gradient(ellipse at var(--fx-x,68%) 50%,var(--fx-color,#ffd45b88),transparent 37%);opacity:0;animation:fxWash .88s ease-out both}
 .fx-burst{position:absolute;left:var(--fx-x,68%);top:50%;width:12px;height:12px;border:3px solid var(--fx-color,#ffd45b);border-radius:50%;box-shadow:0 0 15px 7px var(--fx-color,#ffd45b88),0 0 44px 18px #fff8;animation:fxRing .78s cubic-bezier(.15,.7,.22,1) both}
 .fx-burst i{position:absolute;left:50%;top:50%;width:var(--size,9px);height:var(--size,9px);border-radius:3px;background:var(--particle,#fff3a2);box-shadow:0 0 10px currentColor;animation:fxParticle .85s cubic-bezier(.15,.65,.25,1) var(--delay,0ms) both}
